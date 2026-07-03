@@ -63,6 +63,3 @@ Admins can create clients (with PIN codes) from the **Clients** page. Clients lo
 - The admin password is visible in the client-side bundle; this is a local-first tool
 - For production, add a backend proxy to keep API keys server-side
 
-## License
-
-MIT
