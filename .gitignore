@@ -22,8 +22,11 @@ dist/
 
 # --- Jetro platform (local development tool) ---
 .jetro/cache.duckdb
-.jetro/daemon/credentials.json
+.jetro/daemon/
 .jetro/mcp-config.json
+.jetro/canvas-registry.json
+.jetro/canvases/
+.jetro/context.json
 
 # --- OS files ---
 .DS_Store
